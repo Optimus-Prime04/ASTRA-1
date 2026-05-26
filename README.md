@@ -217,6 +217,29 @@ This project is helping me learn:
 - aerospace engineering concepts
 
 ---
+## PCB Development Status
+
+The current PCB is an early prototype version designed for testing and learning purposes.
+
+This PCB is being used to:
+- Test ESP32 connections
+- Verify MPU6050 and BMP180 communication
+- Check OLED display output
+- Practice PCB routing and component placement
+
+The PCB is still under active development and improvement.
+
+Future PCB revisions will focus on:
+- Cleaner routing
+- Better compact layout
+- Improved power distribution
+- Reduced board size
+- Better sensor placement
+- More professional stack design
+- <img width="636" height="379" alt="Image" src="https://github.com/user-attachments/assets/23ff9be8-4612-499b-adb1-4a86addde52b" />
+
+<img width="1154" height="706" alt="Image" src="https://github.com/user-attachments/assets/c0a1f1b5-05ec-491c-b6cb-43fc7def75cb" />
+This is my first custom PCB project, and the design is continuously improving through testing, mistakes, and redesign iterations.
 
 # Future Plans
 
