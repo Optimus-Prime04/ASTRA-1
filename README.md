@@ -3,6 +3,10 @@
 ASTRA-1 is a student-built autonomous rocket flight computer made for aerospace experimentation and telemetry testing.
 
 This project uses an ESP32 with onboard sensors to measure altitude, acceleration, and movement during flight simulations. The system can display live telemetry data and store flight logs on an SD card for later analysis.
+<img width="857" height="485" alt="Image" src="https://github.com/user-attachments/assets/72e909f3-f562-41b1-8318-92fa294873c4" />
+
+<img width="941" height="562" alt="Image" src="https://github.com/user-attachments/assets/b5c94751-f5c6-45ce-ad60-4bcbfbb6cf56" />
+<img width="1270" height="535" alt="Image" src="https://github.com/user-attachments/assets/11649ddd-5f07-4f25-bd21-4f96a93d2923" />
 
 I started this project because I wanted to learn more about aerospace avionics systems and how real flight computers work. Instead of only learning theory, I wanted to build a working embedded system myself and understand how sensors, telemetry, and flight logic are integrated together.
 # Features
