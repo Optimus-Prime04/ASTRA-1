@@ -1,6 +1,6 @@
 # ASTRA-1 🚀
 
-ASTRA-1 is a student-built autonomous rocket flight computer made for aerospace experimentation and telemetry testing.
+ASTRA-1 is a student-built autonomous rocket flight computer made for aerospace experimentation and telemetry testing
 
 This project uses an ESP32 with onboard sensors to measure altitude, acceleration, and movement during flight simulations. The system can display live telemetry data and store flight logs on an SD card for later analysis.
 <img width="857" height="485" alt="Image" src="https://github.com/user-attachments/assets/72e909f3-f562-41b1-8318-92fa294873c4" />
